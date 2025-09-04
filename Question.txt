@@ -1,0 +1,381 @@
+what is devops?
+Ans. Devops is software devlopment methodology which improves the collabration between developers and operation team using various automation tools.
+This automation tools are implemented using various stages which are part of the DevOps lifecycle.
+
+what is software development life cycle(SDLC)?
+ANS. There are three team developer, testing and operation team and they all are work separately.
+
+what is agile?
+ANS. 
+	Agile is software development methodology. Agile methodology belives in a shorter developmen lifecycle. Developer and testing team work togther.
+	Development is faster to compair to the SDLC.
+
+what is devops?
+ANS.
+	Three teams will work togther in devops.
+
+what is release?
+ANS.
+	It is process starts from requirement stage to application released to end user.
+
+what is build?
+ANS. 
+	The application which is ready for testing is called build.
+OR
+	The set of code in a testable format it's called build.
+
+GIT
+
+1. What is the version control system?
+2. What is git and why using it?
+3. How git is diff from SVN?
+4. What are the Basic command?
+5. What is git merge conflict and how to resolve merge conflict error?
+6. What is git Branch?
+7. How to delete git Branch?
+8. What is the git reset command do?
+9. What does git status command do? Display the current state of the working directory and staging area.
+10. what is git CLONE with example?
+11. what is git PULL with example?
+12. what is git FETCH? fetch will get you all the latest commit but it will not update your local  git repository.
+13. what is diff between git fetch and git pull?
+14. what is git PUSH with explation?  push your changes from your local repository to remote repository.
+15. what is git fork? forking is nothing but it's a create competly independt copy of a git repostiroy.
+16. what is git merge?
+17. what is git sqush? combining multiple commit into a single commit then we can go with the git squash. git rebase -i HEAD~3
+18. what is git rebase? Proccess of moving and combining sequence of commit to base commit. It is not create any extra commit.
+19. what is git cherry-pick? If we have multiple commit in DEV branch and if we want to specific commit into a QA branch then git cherry-pick will use. OR Allow to you clone specific commit from one branch to onther branch.
+20. what is git stash? If you want to save uncommit changes temporary in you working dirctory.
+21  what is git hook? git hooks are scripts that run automatically every time a particuler event occurs in git repository.
+22. what does .gitignore file> what is the use of .git ignor file?
+23. Diff between git and git-hub?
+24. what is Distributed version control system?
+25. what is git revert? while using revert it will revert your changes but it won't remove the commit history rather it will create new commit history.
+26. what is the diff between git "pull request" and git branch?
+27. Explain git architecture.
+
+Jenkins
+
+1. what are the different phases in devops?
+2. what are the difference between continous Integration, continous Delivery and continous Deployment?
+3. what is the continous Integration? Explain with example?
+4. what is the continous Delivery? Explain with example?
+5. what is the continous Deployment?
+6. what is your default work location in jenkins? can we able to custmize this PATH?
+7. can you list out the pluins which you are using in the jenkins? or what are the major plugins using in your project and explain each every plugin in use case?
+8. Name of the components that jenkins is moslty integrated with?
+GIT, BITBUCKET, GIT HUB,
+MAVEN(JAVA PROJECT), ANT(JAVA APPLICATION), MSbuild (.NET APPLICATION), DOCKER, K8s, ANSIBLE CHEF, Junit sonarqube, artifactory.
+
+9. what is Jenkins pipeline?
+ANS. A jenkins pipeline is suite of plugins that supports continous Integration and continous Delivery. It allows defining the entire build proccess, complie the code, testing the
+code, deploying application as code. In jenkins pipeline we are defing jenkinsfile where we define different different stage like compile test sonaqube artifactory, and all
+
+10. what are the plugins?
+ANS. Jenkins plugins allow for integration with various tools, build systems, version control systems, and more. 
+
+11. What are the different types of Jenkins jobs?
+ANS. Freestyel, Maven jobs, pipeline, multipipeline branch,
+
+12. How do you trigger a build in Jenkins?
+ANS. we have trigger a job manul build, using POLL SCM, scan by WEBHOOk.
+
+13. How do you secure Jenkins?
+Using RBAC user policy, Matrix based policy, project-matrix based policy, authenticatin authorization, update jenkins regularly update plugins regularly. applying network policy,
+Backup and recovery for jenkins.
+Audit and monitoring logs
+
+14. what is multibranch pipeline?
+
+15. How code build are happen? are you using POLL SCM or WEBHOOK or MANUAL BUILD? explain how POLL SCM work and WEBHOOK?
+
+16. what is jenkins shared library?
+17. How to setup jenkins slave system?
+18. How can you upload artifacts on the artifactory?
+19. You run the jenkins job and jenkins jobs is failed what do you do? what is your approach when jenkins job faild?
+20. How can you idintifiy a pipeline is declerative or scripted. How can do that?
+21. what pipeline are you using declartive or scripted what do you say?
+22. If may they ask what kind of stages are you using?
+23. How do you store the credentail in jenkins?
+24. why we need to add global credential in jenkins?
+25. How many kind of credential we have added in jenkins?
+26. what is protected branch?
+27. how to backup in jenkins?
+28. what is the pull request? how the approval process does go?
+29. Explain types of the testing done in your pipeline?
+30. what is local virtual and remote artifact repositories?
+31. can you walk through the jenkins pipeline which you have written in your enviroment?
+32. what are the maven goals? validate, complie, test, package, verfiy, install, deploy.
+33. Explain the flow of ci/cd pipeline?
+34. How do you install jenkins on server?
+35. How to configure master slave with ansible?
+36. How to configure plugin? globl tools configuration and configure system
+37. what is diffenece between declarative and scripted pipeline?
+
+
+####################################################################################################################################################
+
+KUBERNETES
+
+1. what is container orchstration? how many container orchstration available in the market?
+2. Explain the value and benfits of container orchstration? Advantages.
+3. what is difference between deploying application on hosts(VM) and containers?
+4. what is kubernetes?
+5. what are the componets on master and worker node?
+6. what is kube-apiserver?
+7. what is pod?
+8. You run the command kube run container? what is the process?
+9. How to k8s is related to docker? so why do we use docker in k8s? can i able to run my k8s withoud docker?
+10. what is difference between k8s and docker swarm?
+11. what is kubelet?
+12. what is etcd?
+13. what is kube-proxy? why do we need it? and what is the advantages?
+14. Typs of the kubernetes setup?
+15. what is deployment? why will use to deployment? exaplain the features?
+16. what is the replica? what is replicaset and replicationController? what is difference between them?
+17. what are different service in k8s?
+18. How do you deploy feature with zero downtime?
+19. what is rolling update and Recreate? exaplain about that?
+20. If you pass sensitive information in Your cluster how would you do that?
+21. If you delete pod (created as part of the deployment) what happens to data inside of it?
+22. what is manifest file and are the major componets of manifest file?
+23. explain about pv and pvc?
+24. How to POD health check is done? Using Readines, Liveness, Startup prob explaintion?
+25. what is schduling Topologies in k8s cluster?
+ANS. nodeName : It is used to specify exectly which node a pod should be run on
+	 nodeSelector: It is way to schduling pod on specific node which have labels
+	 Taint: Taint applys on node level
+	 Tolration: Tolration apply on pod level
+	 corodon: A command to mark a node as unschedulable
+	 nodeaffinity
+26. what is daemonset?
+27. what is replicaset?
+28. what is horizontal pod autoscaler?
+29. How do you deploy a update container with ZERO Downtime in k8s? or How do you deploy a feature with ZERO Downtime?
+30. what is namespace and why we need to use it?
+31. Rolling update usecase?
+32. what is the microservice? explain micro service architecture? where the application developed as a collection of service.
+33. what are the object of kubernetes?
+34. what is use of labels and selector? where the traffic should route we have service where should send the traffic and which pod to send the traffic there are the match label and selector come into the picture.
+35. what is the nodePort service?
+36. what is LoadBalancer service and How you will manage?
+37. what is command to intrect with pod?
+38. what is command to list the pod in particuler NameSpace?
+39. Diff between stateless and statfullsets apps.
+40. what is static pod? when do we use it?
+41. static pod vs daemonset.
+42. How the monitoring a pod? show we configure externally monitoring tools? explain? kubectl get events --sort-by='.lastTimestamp' -n pg-pet
+43. Environment variables in kubernetes? how to define enviroment variables in k8s?
+44. configMap vs secret? what is configMap? config map is nothing but configuration releated information to store our env. variable so we use config map.
+45. what is secret?
+46. How to setup resource limits?
+47. what is ingress controller? exaplain about ingress controller? SSL/TLS
+48. Explain Rolling update and recreate container with new version?
+49. explain blue/green deployment application release model?
+50. what is Helm chart and How do you use it with EKS?
+Ans. Helm chart is package of pre-configured k8s resource.
+     Helm chart is package manager for kubernetes that simplifies the deployment of application.
+	 you can use helm chart to deploy complex application on k8s with sinle command.
+	 
+51. How do you secure k8s cluster in eks?
+Ans. Usin IAM roles and policy.
+     Implmenting network policies.
+	 enabling RBAC
+	 encrypting secret
+	 regularly updating the cluster and it's componetes.
+	 
+#################################################################################################################################
+
+Docker
+
+1. what is the docker?
+2. what are the containers?
+3. what is diff between virtualization and docker?
+4. Name and Explain the components of Docker?
+Docker Engine - docker daemon, docker client
+docker container
+Dockerfile
+docker images
+DockerHub
+docker compose
+5. Docker architecture?
+6. Explain Docker Lifecycle?
+7. Docker File Components?
+8. create Dockerfile for httpd?
+FROM centos:7
+RUN yum update -y && \
+    yum install httpd vim -y && \
+    rm -rf /var/yum/cache/*
+WORKDIR /var/www/html/
+COPY index.html .
+ADD 
+EXPOSE 80 443
+CMD ["/usr/sbin/httpd","-D","FOREGROUND"]
+ 
+9. create Nginx Dockerfile?
+
+FROM ubuntu:latest
+RUN apt-get -y update && apt-get -y install nginx
+COPY
+RUN mkdir -p /usr/share/nginx/html
+WORKDIR /usr/share/nginx/html
+EXPOSE 80
+CMD ["/usr/sbin/nginx","-g","daemon off;"]
+
+
+10. create tomcat dockerfile
+11. create nodjs Dockerfile?
+FROM nodejs
+WORKDIR /usr/src/app
+COPY nodeapp/* .
+RUN npm install
+EXPOSE 3030
+CMD ["npm","start"]
+
+
+11. Explain docker command.
+12. Restart always command.
+13. Name and explain the state of a docker container.
+14. can a Paused Container Be removed from Docker?
+15. How to start, stop and kill a container?
+16. Can you tell the difference between CMD and ENTRYPOINT?
+17. what is the difference between docker ADD and COPY?
+18. Can a container Restart by itself?
+19. what does the docker info command do?
+20. why is Docker system prune used? what does it do?
+21. How do you inspect the metadata of a docker image?
+22. How do you limit the cpu and memory usage of Docker container? docker run --cpu=3 -m 1024 imageID
+23. Describe the lifecycle of a docker container?
+24. where are the docker volumes stored in Docker?
+25. what are docker object labels?
+26. How do you update docker container without losing data?
+27. How do you update a docker container without losing data?
+28. How do you Debug issues in a docker container?
+29. Docker volume?
+30. Docker network?
+31. what is multistage docker build.
+
+
+##################################################################
+
+AWS
+
+1. what is aws?
+2. what are the components of aws?
+3. what are key-pairs?
+4. what is s3?
+5. what are the pricing models for EC2 instaces?
+6. what are the types of volume for ec2 instance?
+7. what are instance store?
+8. what are EBS volumes?
+9. what are the types of volume in EBS?
+10. what are the different types of instances?
+11. what is the auto-scaling and what are the components?
+12. what are the reserved instances? that you can reserve a fixed capacity of EC2 instances.
+13. what is AMI?
+14. what is EIP?
+15. what is cloudwatch?
+16. what are the types in CloudWatch?
+17. what are the cloudwatch matrix?
+18. what is the minimum and maximum size of individual objects that you can store in s3?
+19. what are the different storage classes in s3?  explain about it.
+20. what is default storage class in s3?
+21. what is glacier?
+22. How can you secure access to your s3 bucket?
+23. How can you encrpt data in s3?
+24. what are the parameters for s3 pricing?
+25. What is the pre-requisite to work with Cross region replication in S3? 
+26. what are the roles?
+27. what are the policy and what are the types of policies?
+28. what is cloudfront? is content delivery network of AWS. it is distributed content their content with load latency and high data transfer speed.
+29. what is the maximum individual arcivel 
+
+
+###############################################################
+Terraform
+#############################################################
+
+what is terraform?
+Terraform is an open-source infrastructure as a code tool that enable you to safely and predicatably provision and manage infrastructure in any cloud.
+
+what is terraform plan?
+ANS.
+	So, when you run the terraform plan, it will show you what it will create and destroy in the enviroment based on the code that you specified in the terraform file.
+	
+terraform apply?
+ANS.
+	So, it will show you what it is planning to create and whether you want to create it or not.
+	
+what is provider?
+
+what is resource?
+Resource block describes one or more infrastructure objects associated with a provider.
+Example:
+resource aws_instance
+resource aws_alb
+resource iam_user
+resource digitalocean_droplet
+
+
+5. Create GitHub Repository through Terraform
+6. Terraform destroy? terraform allows us to destroy all the resource that are created withinn the folder.
+7. Terraform destroy with target.
+ANS. terraform destroy with -target flag allows us to destroy specific resource.
+     The -target option can be used to focus Terraform's attention on only a subset of resources.
+	 combination of: Resource Type + Local Resource Name
+	 onther way to destroy resources to comment source code.
+	 
+8. Terraform State File?
+ANS. Terraform stores the state of the infrastructure that is being created from the TF files.
+	 This state allows terraform to map real world resources to your existing configuration.
+	 whenever you create a resource, you have created a resource of ec2 instance, terraform behind the scenes, it also stores the information associated with resource in a file
+	 called as terraform state file and through this specific state file, Terraform tracks your infrastructure related data.
+	 
+	 one more important thing that you should know is that statefile contains the information associated with resources that are currently live.
+	 
+9. Desired state & current state?
+ANS. Desired state -> terraform primary function is to create, modify and destroy infrastructure resources to match the desired state in a Terraform configuration.
+     Current state -> Current state is the actual state of a resource that is currently deployed.
+	 
+10. Challenges with the current state on computed values(NEW)?
+ANS. So, in terraform file primary function is to create, modify and destroy. So, terraform configuration file we have primary create ec2 instance
+
+Terraformconfig file
+
+resource "aws_instance" "myec2" {
+    ami = "ami-0649bea3443ede307"
+    instance_type = "t2.micro"
+}
+create ec2 instace go and create a one more sg and attach to the running instance.
+Now, go into tf state file and check the security group there is mention default security group and now we will chnage default sg to custom sg and apply to the current running instace.
+
+# terraform refresh
+check the tfstate file you have see sg is custom group.
+
+
+10. provider detaild
+ANS. task 
+
+terraform {
+  required_providers {
+    aws = {
+      source = "hashicorp/aws"
+      version = "~>3.0"
+    }
+  }
+}
+
+provider "aws" {
+  region = "us-east-2"
+}
+
+# terraform init -->> install latest version in 3.27 it's locked your version on specific because of security purpose as well as your application running on specfic version.
+ if you change version 3 to 2 and 3 to 4 and apply
+# terraform init --?? it will not initalizing new version of tf file so, bascially you need to use terraform upgrade command
+# terraform init -upgrade
+
+Terraform dependency lock file allows us to lock to a specific version of the provider.
+
+If a particuler provider already has a selection recorded in th lock file, terraform will always re-select that version for installation, if a newer version has become available.
+
+You can override that behavior by adding the "-upgrade" option when you run terraform init.
